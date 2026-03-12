@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Void — Generative Art</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+
+  <div id="ui-panel" class="panel">
+    <div class="panel-header">
+      <h1>Void</h1>
+      <button id="fullscreen-btn" class="icon-btn" title="Fullscreen">⛶</button>
+    </div>
+
+    <div id="mode-selector" class="section">
+      <label>Mode</label>
+      <div id="mode-tabs" class="tabs"></div>
+    </div>
+
+    <div id="palette-selector" class="section">
+      <label>Palette</label>
+      <div id="palette-swatches" class="swatches"></div>
+    </div>
+
+    <div id="parameters" class="section">
+      <label>Parameters</label>
+      <div id="param-controls"></div>
+    </div>
+
+    <div class="section controls">
+      <button id="play-pause-btn" class="btn">⏸ Pause</button>
+      <button id="export-btn" class="btn">💾 Save PNG</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
